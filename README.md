@@ -12,7 +12,9 @@
   <a href="https://github.com/avirajsingh0119">
     <img src="https://img.shields.io/badge/GitHub-AvirajSingh0119-black?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://www.linkedin.com/in/aviraj-singh/">
+  <a href="https://www.linkedin.com/in/
+aviraj-singh-4322722b7
+/in/aviraj-singh/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
