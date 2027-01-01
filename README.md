@@ -121,4 +121,8 @@ Hello! I'm Aviraj Singh, a Diploma student in Computer Science and Engineering a
   <a href="https://github.com/avirajsingh0119">
     <img src="https://img.shields.io/badge/GitHub-My_Profile-black?style=for-the-badge&logo=github"/>
   </a>
+
+  <a href="https://www.linkedin.com/in/aviraj-singh-4322722b7/">
+    <img src="https://img.shields.io/badge/LinkedIn-My_Profile-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
 </p>
