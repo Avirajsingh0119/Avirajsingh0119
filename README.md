@@ -1,124 +1,134 @@
-<h1 align="center">Hi, I'm Aviraj Singh</h1>
-<h3 align="center">Mobile App Developer | Building things for Android & iOS</h3>
+<h1 align="center">Hi 👋, I'm Aviraj Singh</h1>
+
+<h3 align="center">
+  Computer Science Engineering Student | Aspiring Software Developer
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA3FF&center=true&vCenter=true&width=600&lines=Mobile+App+Developer;Android+%7C+iOS+%7C+Flutter+%7C+Kotlin;Turning+ideas+into+apps;Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Android+Development;Java+%7C+Python+%7C+Web+Development;Learning+and+Building+Every+Day" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Welcome%20to%20my%20profile&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-</p>
-
----
-
-### About Me
-
-- I build mobile applications and love turning ideas into real apps
-- Currently sharpening my skills in mobile development
-- Ask me about Android, Kotlin, Flutter, or app development in general
-- Reach me at **avirajsingh936@gmail.com**
-
----
-
-### Skills & Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-</p>
-
-<!-- Edit the badges above to match your actual stack -->
-
----
-
-### Featured Projects
-
-<table align="center">
-  <tr>
-    <td width="50%">
-      <h3 align="center">Project One</h3>
-      <p align="center">Short one-line description of what this app does.</p>
-      <p align="center">
-        <a href="#">View Repo</a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Project Two</h3>
-      <p align="center">Short one-line description of what this app does.</p>
-      <p align="center">
-        <a href="#">View Repo</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Project Three</h3>
-      <p align="center">Short one-line description of what this app does.</p>
-      <p align="center">
-        <a href="#">View Repo</a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Project Four</h3>
-      <p align="center">Short one-line description of what this app does.</p>
-      <p align="center">
-        <a href="#">View Repo</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<!-- Replace "#" with your repo links, and update titles/descriptions -->
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=avirajsingh936&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=avirajsingh936&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avirajsingh936&layout=compact&theme=tokyonight&hide_border=true" width="60%" />
-</p>
-
-<!-- Replace "avirajsingh936" above with your actual GitHub username -->
-
----
-
-### Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avirajsingh936&theme=react-dark&hide_border=true" width="90%" />
-</p>
-
----
-
-### Connect With Me
-
-<p align="center">
-  <a href="mailto:avirajsingh936@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://github.com/avirajsingh0119">
+    <img src="https://img.shields.io/badge/GitHub-AvirajSingh0119-black?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://www.instagram.com/as_avi90s" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/er_avirajsingh_1" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/aviraj-singh/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm Aviraj Singh, a Diploma student in Computer Science and Engineering at Centurion University of Technology and Management.
+
+- 🎓 Pursuing Diploma in Computer Science & Engineering.
+- 💻 Interested in Software and Application Development.
+- 📱 Exploring Android Application Development.
+- 🌐 Learning Web Development.
+- ☁️ Exploring Cloud Computing and AWS.
+- 🤖 Interested in Artificial Intelligence.
+- 🚀 Passionate about learning new technologies and building projects.
+
+---
+
+## 🎓 Education
+
+**Centurion University of Technology and Management**
+
+- Course: Diploma
+- Branch: Computer Science and Engineering
+- Expected Completion: May 2027
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-<p align="center">Thanks for visiting my profile — feel free to check out my repositories!</p>
+### Web Development
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+### Mobile & Backend Technologies
+<p>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
+</p>
+
+### Cloud & Development Tools
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+---
+
+## 💼 My Projects
+
+### 1. CGCNN / AI Project
+- Exploring Artificial Intelligence and machine learning concepts.
+- Working with AI-related project development.
+
+### 2. Riverlink India – Android Application
+- Android application development project.
+- Exploring mobile application functionality and development.
+
+### 3. COVID-19 Analysis
+- Python-based data analysis project.
+- Exploring COVID-19 related data and analysis.
+
+### 4. Parking Management System
+- Java-based project.
+- Focused on parking management functionality.
+
+---
+
+## 🏆 Certifications & Achievements
+
+- NxtWave Intensive AI Bootcamp Certificate.
+- Learning and developing practical technical projects.
+- Exploring new technologies and programming concepts.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=avirajsingh0119&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avirajsingh0119&layout=compact&theme=tokyonight" height="170"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+<a href="https://github.com/avirajsingh0119">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/aviraj-singh/">
+<img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+</p>
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+  <br/>
+  ⭐ Keep Learning | Keep Building | Keep Growing ⭐
+</p>
