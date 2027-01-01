@@ -119,7 +119,7 @@ Hello! I'm Aviraj Singh, a Diploma student in Computer Science and Engineering a
 
 <p>
 <a href="https://github.com/avirajsingh0119">
-<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-https://github.com/avirajsingh0119-black?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/aviraj-singh/">
